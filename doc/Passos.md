@@ -18,3 +18,5 @@ Gostaria do documento geral em markdown, do documento da sprint, da spec de prod
     5.5 Diagrama de classe e de atividade
     5.6 Plano de teste
 6- Implementação no vscode via github copilot
+    6.1 Baseado no documento #devmentor-miniecommerce-geral.md, no documento #devmentor-miniecommerce-sprints.md, implemente a Sprint 1 — Setup & Deploy (15 min)
+    6.2 Baseado no documento #devmentor-miniecommerce-geral.md, no documento #devmentor-miniecommerce-sprints.md, implemente a Sprint 2 ...
