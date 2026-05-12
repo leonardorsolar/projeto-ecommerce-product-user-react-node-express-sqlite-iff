@@ -1,22 +1,113 @@
+# Plano de Execução — Mini Ecommerce
 
-Parte 1: (1 a 4 tempo de 15 minutos)
-Parte 2: (5 tempo de 20 minutos)
-Parte 3: (6 .... tempo de x minutos)
+## Parte 1 — Preparação do Projeto
 
-1- Criar o projeto no github
-2- Usar o prompt no chat de preferência: 01-Devmentor-projeto-inicial-v02 
-    2.1 copie e ecole o conteudo no chat.
-    2.2 Responda as perguntas
-3- Solicite a ia os seguinets documentos:
-Gostaria do documento geral em markdown, do documento da sprint, da spec de produtos e da spec de usuario, todas em markdown para download
-4- Importar os documento na pastas doc do vscode
-5- Criar o arquivo arquitetura.drawio e criar:
-    5.1 Arquitetura do projeto
-    5.2 Modelagem do sistema ( jornada do usuário)
-    5.3 Projeto de inetrface (prótótipo)
-    5.4 Projeto de banco de dados
-    5.5 Diagrama de classe e de atividade
-    5.6 Plano de teste
-6- Implementação no vscode via github copilot
-    6.1 Baseado no documento #devmentor-miniecommerce-geral.md, no documento #devmentor-miniecommerce-sprints.md, implemente a Sprint 1 — Setup & Deploy (15 min)
-    6.2 Baseado no documento #devmentor-miniecommerce-geral.md, no documento #devmentor-miniecommerce-sprints.md, implemente a Sprint 2 ...
+**(Itens 1 a 4 — tempo estimado: 15 minutos)**
+
+### 1 — Criar o projeto no GitHub
+
+---
+
+### 2 — Usar o prompt no chat de preferência
+
+**Prompt:** `01-Devmentor-projeto-inicial-v02`
+
+#### 2.1
+
+Copie e cole o conteúdo no chat.
+
+#### 2.2
+
+Responda às perguntas realizadas pela IA.
+
+---
+
+### 3 — Solicitar à IA os seguintes documentos
+
+Solicite os documentos abaixo em **Markdown** para download:
+
+* Documento geral do projeto
+* Documento das sprints
+* Spec de produtos
+* Spec de usuários
+
+---
+
+### 4 — Importar os documentos no VSCode
+
+Importe todos os arquivos para a pasta:
+
+```txt
+/docs
+```
+
+---
+
+# Parte 2 — Modelagem e Arquitetura
+
+**(Item 5 — tempo estimado: 20 minutos)**
+
+## 5 — Criar o arquivo `arquitetura.drawio`
+
+Desenvolver os seguintes diagramas e modelagens:
+
+### 5.1 — Arquitetura do projeto
+
+---
+
+### 5.2 — Modelagem do sistema
+
+*(Jornada do usuário)*
+
+---
+
+### 5.3 — Projeto de interface
+
+*(Protótipo)*
+
+---
+
+### 5.4 — Projeto de banco de dados
+
+---
+
+### 5.5 — Diagramas
+
+* Diagrama de Classes
+* Diagrama de Atividades
+
+---
+
+### 5.6 — Plano de testes
+
+---
+
+# Parte 3 — Implementação
+
+**(Item 6 — tempo estimado: 40 minutos)**
+
+## 6 — Implementação no VSCode via GitHub Copilot
+
+### 6.1 — Sprint 1 — Setup & Deploy
+
+Baseado nos documentos:
+
+* `#devmentor-miniecommerce-geral.md`
+* `#devmentor-miniecommerce-sprints.md`
+
+Implemente:
+
+```txt
+Sprint 1 — Setup & Deploy
+```
+
+---
+
+### 6.2 — Sprint 2
+
+Baseado nos documentos:
+
+* `#devmentor-miniecommerce-geral.md`
+* `#devmentor-miniecommerce-sprints.md`
+
+Implemente a próxima sprint definida no planejamento do projeto.
